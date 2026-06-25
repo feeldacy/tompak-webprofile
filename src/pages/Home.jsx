@@ -38,7 +38,7 @@ export default function Home() {
       >
         <div className="max-w-5xl mx-auto text-center">
           <h1 className="text-5xl md:text-7xl font-heading font-bold text-secondary mb-6">
-            Welcome to Tompak Village
+            Selamat datang di Tompak!
           </h1>
           <p className="text-xl md:text-2xl text-neutral-subtext max-w-3xl mx-auto leading-relaxed">
             A timeless sanctuary where heritage meets innovation, nestled in the
