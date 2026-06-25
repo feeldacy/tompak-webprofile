@@ -41,8 +41,7 @@ export default function Home() {
             Selamat datang di Tompak!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
           </h1>
           <p className="text-xl md:text-2xl text-neutral-subtext max-w-3xl mx-auto leading-relaxed">
-            A timeless sanctuary where heritage meets innovation, nestled in the
-            heart of nature
+            Dusun yang banyak banyak kakao 
           </p>
         </div>
       </motion.section>
