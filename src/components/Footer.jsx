@@ -1,13 +1,44 @@
+import { motion } from "framer-motion";
+import { FaFacebook, FaInstagram, FaTwitter, FaYoutube } from "react-icons/fa";
+
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
+  const socialLinks = [
+    { icon: <FaFacebook />, url: "#", label: "Facebook" },
+    { icon: <FaInstagram />, url: "#", label: "Instagram" },
+    { icon: <FaTwitter />, url: "#", label: "Twitter" },
+    { icon: <FaYoutube />, url: "#", label: "YouTube" },
+  ];
+
   return (
-    <footer className="bg-secondary text-white py-8 mt-auto">
-      <div className="max-w-7xl mx-auto px-6 text-center">
-        <p className="text-lg mb-2">
-          © {currentYear} Village Profile. All rights reserved.
-        </p>
-        <p className="text-base opacity-90">Built with ❤️ for our Village</p>
+    <footer className="bg-gradient-to-b from-white via-[#F0FBF7] to-[#E8F5F0] py-12 mt-auto border-t border-white/20">
+      <div className="max-w-7xl mx-auto px-6">
+        {/* Social Media Icons */}
+        <div className="flex justify-center gap-4 mb-8">
+          {socialLinks.map((social, index) => (
+            <motion.a
+              key={index}
+              href={social.url}
+              aria-label={social.label}
+              whileHover={{ scale: 1.1, y: -3 }}
+              whileTap={{ scale: 0.95 }}
+              className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-full p-3 text-secondary hover:text-accent hover:shadow-lg hover:shadow-[#A8E6CF]/50 transition-all duration-300 text-2xl"
+            >
+              {social.icon}
+            </motion.a>
+          ))}
+        </div>
+
+        {/* Credits */}
+        <div className="text-center">
+          <p className="text-lg text-neutral-text mb-2">
+            © {currentYear} Tompak Village. All rights reserved.
+          </p>
+          <p className="text-base text-neutral-subtext">
+            Built with ❤️ for Tompak Village
+          </p>
+        </div>
       </div>
     </footer>
   );
