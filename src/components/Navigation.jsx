@@ -12,27 +12,28 @@ export default function Navigation() {
     { to: "heritage", label: "Heritage" },
     { to: "cacao", label: "Cacao" },
     { to: "activities", label: "Activities" },
+    { to: "articles", label: "Articles" },
     { to: "documentation", label: "Documentation" },
   ];
 
   // Smooth scroll to section
   const scrollToSection = (sectionId) => {
-    if (location.pathname !== '/') {
+    if (location.pathname !== "/") {
       window.location.href = `/#${sectionId}`;
       return;
     }
-    
+
     const element = document.getElementById(sectionId);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      element.scrollIntoView({ behavior: "smooth" });
     }
     setIsMenuOpen(false);
   };
 
   // Detect active section on scroll
   useEffect(() => {
-    if (location.pathname !== '/') {
-      setActiveSection('');
+    if (location.pathname !== "/") {
+      setActiveSection("");
       return;
     }
 
@@ -44,10 +45,18 @@ export default function Navigation() {
           }
         });
       },
-      { threshold: [0.3], rootMargin: '-100px 0px -50% 0px' }
+      { threshold: [0.3], rootMargin: "-100px 0px -50% 0px" },
     );
 
-    const sections = ['home', 'about', 'heritage', 'cacao', 'activities', 'documentation'];
+    const sections = [
+      "home",
+      "about",
+      "heritage",
+      "cacao",
+      "activities",
+      "articles",
+      "documentation",
+    ];
     sections.forEach((id) => {
       const element = document.getElementById(id);
       if (element) observer.observe(element);
@@ -57,8 +66,11 @@ export default function Navigation() {
   }, [location.pathname]);
 
   const isActive = (sectionId) => {
-    if (location.pathname !== '/') return false;
-    return activeSection === sectionId || (sectionId === 'home' && activeSection === 'about');
+    if (location.pathname !== "/") return false;
+    return (
+      activeSection === sectionId ||
+      (sectionId === "home" && activeSection === "about")
+    );
   };
 
   return (
@@ -67,7 +79,7 @@ export default function Navigation() {
         <div className="flex items-center justify-between">
           {/* Logo/Brand */}
           <button
-            onClick={() => scrollToSection('home')}
+            onClick={() => scrollToSection("home")}
             className="text-2xl font-heading font-bold text-secondary hover:text-accent transition-colors"
           >
             Tompak Profile
@@ -145,4 +157,3 @@ export default function Navigation() {
     </header>
   );
 }
-

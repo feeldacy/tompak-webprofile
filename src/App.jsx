@@ -4,9 +4,11 @@ import Navigation from "./components/Navigation";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 
-// Lazy load Activities and Gallery pages for performance
+// Lazy load pages for performance
 const ActivitiesPage = lazy(() => import("./pages/ActivitiesPage"));
 const Gallery = lazy(() => import("./pages/Gallery"));
+const ArticlesPage = lazy(() => import("./pages/ArticlesPage"));
+const ArticleDetail = lazy(() => import("./pages/ArticleDetail"));
 
 function App() {
   return (
@@ -28,6 +30,8 @@ function App() {
               <Route path="/" element={<Home />} />
               <Route path="/activities" element={<ActivitiesPage />} />
               <Route path="/gallery" element={<Gallery />} />
+              <Route path="/articles" element={<ArticlesPage />} />
+              <Route path="/articles/:slug" element={<ArticleDetail />} />
             </Routes>
           </Suspense>
         </main>
