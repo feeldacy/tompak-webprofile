@@ -6,7 +6,7 @@ export default function Footer() {
 
   const socialLinks = [
     { icon: <FaFacebook />, url: "#", label: "Facebook" },
-    { icon: <FaInstagram />, url: "#", label: "Instagram" },
+    { icon: <FaInstagram />, url: "https://www.instagram.com/tompak_official/", label: "Instagram" },
     { icon: <FaTwitter />, url: "#", label: "Twitter" },
     { icon: <FaYoutube />, url: "#", label: "YouTube" },
   ];
@@ -33,10 +33,10 @@ export default function Footer() {
         {/* Credits */}
         <div className="text-center">
           <p className="text-lg text-neutral-text mb-2">
-            © {currentYear} Tompak Village. All rights reserved.
+            © {currentYear} Dusun Tompak. Hak cipta dilindungi.
           </p>
           <p className="text-base text-neutral-subtext">
-            Built with ❤️ for Tompak Village
+            Dibuat dan disusun oleh <span className="font-semibold text-secondary">TIM KKN-PPM UGM 2026 PERIODE 2 - KICAUAN MENOREH</span>
           </p>
         </div>
       </div>

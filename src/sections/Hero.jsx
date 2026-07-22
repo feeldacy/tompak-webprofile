@@ -7,7 +7,6 @@ import {
 } from "framer-motion";
 
 
-
 export default function Hero() {
   const { scrollY } = useScroll();
 

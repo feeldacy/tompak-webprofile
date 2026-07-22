@@ -5,12 +5,36 @@ export default function Documentation() {
   const navigate = useNavigate();
 
   const images = [
-    { id: 1, url: "https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?w=600&q=80", alt: "Village landscape" },
-    { id: 2, url: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&q=80", alt: "Community gathering" },
-    { id: 3, url: "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=600&q=80", alt: "Traditional crafts" },
-    { id: 4, url: "https://images.unsplash.com/photo-1502085671122-2d218cd434e6?w=600&q=80", alt: "Village architecture" },
-    { id: 5, url: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80", alt: "Natural beauty" },
-    { id: 6, url: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80", alt: "Scenic views" }
+    {
+      id: 1,
+      url: "https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?w=600&q=80",
+      alt: "Village landscape",
+    },
+    {
+      id: 2,
+      url: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&q=80",
+      alt: "Community gathering",
+    },
+    {
+      id: 3,
+      url: "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=600&q=80",
+      alt: "Traditional crafts",
+    },
+    {
+      id: 4,
+      url: "https://images.unsplash.com/photo-1502085671122-2d218cd434e6?w=600&q=80",
+      alt: "Village architecture",
+    },
+    {
+      id: 5,
+      url: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80",
+      alt: "Natural beauty",
+    },
+    {
+      id: 6,
+      url: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80",
+      alt: "Scenic views",
+    },
   ];
 
   return (
@@ -66,7 +90,7 @@ export default function Documentation() {
           className="text-center"
         >
           <button
-            onClick={() => navigate('/gallery')}
+            onClick={() => navigate("/gallery")}
             className="bg-white/10 backdrop-blur-md border-2 border-white/30 text-secondary px-8 py-4 rounded-full text-lg font-medium hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-2xl min-h-[48px] min-w-[160px]"
           >
             View Full Gallery
